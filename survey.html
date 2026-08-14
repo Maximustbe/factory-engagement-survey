@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Опрос — Пульс команды</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <main class="survey-shell">
+    <header class="survey-header">
+      <a class="back" href="index.html">← На главную</a>
+      <div class="progress-wrap">
+        <div class="progress-meta"><span id="progressText">Вопрос 1 из 10</span><span id="progressPct">10%</span></div>
+        <div class="progress"><span id="progressBar"></span></div>
+      </div>
+    </header>
+
+    <section class="survey-card">
+      <form id="surveyForm">
+        <div id="questionArea"></div>
+        <div class="survey-nav">
+          <button type="button" id="prevBtn" class="secondary-btn">← Назад</button>
+          <button type="button" id="nextBtn" class="primary-btn">Далее →</button>
+        </div>
+      </form>
+    </section>
+
+    <div id="success" class="success-card hidden">
+      <div class="success-icon">✓</div>
+      <h1>Спасибо за участие</h1>
+      <p>Ответы сохранены. Результат используется для анализа состояния команды и планирования улучшений.</p>
+      <a class="primary-btn" href="index.html">Вернуться на главную</a>
+    </div>
+
+    <p class="privacy-note">Пожалуйста, отвечайте честно. Результаты предназначены для организационной аналитики и не являются медицинской или психологической диагностикой.</p>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="assets/config.js"></script>
+  <script src="assets/survey.js"></script>
+</body>
+</html>
